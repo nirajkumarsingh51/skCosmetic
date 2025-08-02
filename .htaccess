@@ -1,0 +1,11 @@
+# Remove .html extension from URLs
+RewriteEngine On
+# If the request is for a file that exists, serve it
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+# Remove .html extension
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.html [L]
+# Optionally, redirect .html URLs to extensionless
+RewriteCond %{THE_REQUEST} /([^.]+)\.html [NC]
+RewriteRule ^ /%1 [R=301,L]

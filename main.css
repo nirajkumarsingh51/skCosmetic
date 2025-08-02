@@ -1,0 +1,52 @@
+/* Fallbacks for custom Tailwind color classes */
+.border-primary { border-color: #0055ff !important; }
+.text-dark { color: #2D1832 !important; }
+.bg-dark { background-color: #2D1832 !important; }
+.text-primary { color: #FF6B98 !important; }
+.bg-primary { background-color: #FF6B98 !important; }
+.text-secondary { color: #FFC0D3 !important; }
+.bg-secondary { background-color: #FFC0D3 !important; }
+.text-accent { color: #8A2BE2 !important; }
+.bg-accent { background-color: #8A2BE2 !important; }
+.text-light { color: #FFF5F8 !important; }
+.bg-light { background-color: #FFF5F8 !important; }
+/* main.css */
+/* All custom CSS from the <style> tag in the original HTML file goes here. */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #FFF5F8 0%, #FFC0D3 100%);
+}
+
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.floating-whatsapp {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.category-btn.active {
+    background-color: #FF6B98;
+    color: rgb(245, 245, 245);
+}

@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B98',
+                        secondary: '#FFC0D3',
+                        accent: '#8A2BE2',
+                        light: '#FFF5F8',
+                        dark: '#2D1832'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="custom cosmetics, personalized beauty products, SK Cosmetic, lipstick, serum, cream, makeup, branded cosmetics, eco-friendly, cruelty-free, beauty products Pakistan, custom makeup, SEA, search engine advertising, best cosmetics, beauty brand, skin care, organic cosmetics, custom lipstick, custom serum, custom cream, custom makeup, beauty blog, customer feedback, product reviews, product videos, order online, buy cosmetics, beauty shop, beauty store, beauty products online">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="SK Cosmetic">
+    <link rel="canonical" href="https://skcosmetic.com/">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="SK Cosmetic - Custom Beauty Products">
+    <meta property="og:description" content="Custom beauty products designed for every skin type. Explore our personalized cosmetics collection, customer reviews, and product videos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://skcosmetic.com/">
+    <meta property="og:image" content="https://skcosmetic.com/og-image.jpg">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SK Cosmetic - Custom Beauty Products">
+    <meta name="twitter:description" content="Custom beauty products for every skin type. Personalized, eco-friendly, and cruelty-free.">
+    <meta name="twitter:image" content="https://skcosmetic.com/og-image.jpg">
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SK Cosmetic",
+      "url": "https://skcosmetic.com/",
+      "logo": "https://skcosmetic.com/logo.png",
+      "sameAs": [
+        "https://instagram.com/skcosmetic",
+        "https://facebook.com/skcosmetic",
+        "https://twitter.com/skcosmetic",
+        "https://pinterest.com/skcosmetic"
+      ],
+      "description": "Custom beauty products designed for every skin type. Personalized cosmetics for individuals and businesses.",
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+1-555-123-4567",
+        "contactType": "customer service",
+        "email": "info@skcosmetic.com"
+      }],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Beauty Lane",
+        "addressLocality": "Cosmetic City",
+        "addressRegion": "CC",
+        "postalCode": "12345",
+        "addressCountry": "PK"
+      }
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SK Cosmetic - Custom beauty products designed for every skin type. Explore our personalized cosmetics collection.">
+    <title>SK Cosmetic - Custom Beauty Products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="bg-light text-dark">
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white rounded-full p-4 shadow-lg hover:bg-green-600 transition-all floating-whatsapp">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-40">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="#" class="flex items-center">
+                    <span class="text-primary font-serif text-2xl font-bold">SK Cosmetic</span>
+                </a>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-dark hover:text-primary transition-colors">Home</a>
+                    <a href="#products" class="text-dark hover:text-primary transition-colors">Products</a>
+                    <a href="#about" class="text-dark hover:text-primary transition-colors">About</a>
+                    <a href="#blog" class="text-dark hover:text-primary transition-colors">Blog</a>
+                    <a href="#contact" class="text-dark hover:text-primary transition-colors">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="https://instagram.com/skcosmetic" target="_blank" class="text-dark hover:text-primary transition-colors">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="https://facebook.com/skcosmetic" target="_blank" class="text-dark hover:text-primary transition-colors">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a>
+                    <button id="mobile-menu-button" class="md:hidden text-dark focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden pt-4 pb-2">
+                <a href="#home" class="block py-2 text-dark hover:text-primary transition-colors">Home</a>
+                <a href="#products" class="block py-2 text-dark hover:text-primary transition-colors">Products</a>
+                <a href="#about" class="block py-2 text-dark hover:text-primary transition-colors">About</a>
+                <a href="#blog" class="block py-2 text-dark hover:text-primary transition-colors">Blog</a>
+                <a href="#contact" class="block py-2 text-dark hover:text-primary transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Beauty Products <span class="text-primary">Customized</span> For Your Skin
+                    </h1>
+                    <p class="text-lg mb-8 max-w-lg">
+                        Discover our range of personalized beauty products designed for every skin type. 
+                        Crafted with care to enhance your natural beauty.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#products" class="bg-primary hover:bg-opacity-90 text-white font-medium py-3 px-8 rounded-full transition-all">
+                            Explore Products
+                        </a>
+                        <a href="#contact" class="border-2 border-primary text-primary hover:bg-primary hover:text-white font-medium py-3 px-8 rounded-full transition-all">
+                            Contact Us
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -top-6 -left-6 w-32 h-32 bg-secondary rounded-full opacity-50"></div>
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-accent rounded-full opacity-30"></div>
+                        <svg class="w-full max-w-md" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B98;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8A2BE2;stop-opacity:0.6" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="250" cy="250" r="200" fill="white" />
+                            <g transform="translate(100, 100)">
+                                <!-- Cosmetic Bottle -->
+                                <rect x="100" y="50" width="100" height="200" rx="20" fill="#FFF5F8" stroke="#FF6B98" stroke-width="3" />
+                                <rect x="120" y="70" width="60" height="160" rx="10" fill="url(#grad1)" opacity="0.7" />
+                                <circle cx="150" cy="50" r="25" fill="#FFF5F8" stroke="#FF6B98" stroke-width="3" />
+                                <circle cx="150" cy="50" r="15" fill="#FF6B98" opacity="0.5" />
+                                
+                                <!-- Lipstick -->
+                                <rect x="220" y="150" width="30" height="100" rx="5" fill="#FF6B98" />
+                                <path d="M220,150 L250,150 L235,120 Z" fill="#8A2BE2" />
+                                
+                                <!-- Cream Jar -->
+                                <circle cx="70" cy="200" r="40" fill="#FFF5F8" stroke="#FF6B98" stroke-width="3" />
+                                <ellipse cx="70" cy="180" rx="30" ry="10" fill="#FFC0D3" />
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">Our Custom Products</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Explore our range of personalized beauty products designed to enhance your natural beauty
+                    and cater to your unique skin needs.
+                </p>
+            </div>
+            
+            <!-- Category Filter -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button class="category-btn active px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all" data-category="all">
+                    All Products
+                </button>
+                <button class="category-btn px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all" data-category="lipstick">
+                    Lipstick
+                </button>
+                <button class="category-btn px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all" data-category="serum">
+                    Serum
+                </button>
+                <button class="category-btn px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all" data-category="cream">
+                    Cream
+                </button>
+                <button class="category-btn px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all" data-category="makeup">
+                    Makeup
+                </button>
+            </div>
+            
+            <!-- Products Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="lipstick">
+                    <div class="h-64 bg-secondary relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFC0D3" />
+                            <g transform="translate(60, 30)">
+                                <rect x="10" y="20" width="30" height="120" rx="5" fill="#FF6B98" />
+                                <path d="M10,20 L40,20 L25,0 Z" fill="#8A2BE2" />
+                                <rect x="15" y="140" width="20" height="20" rx="2" fill="#2D1832" />
+                            </g>
+                        </svg>
+                        <div class="absolute top-4 right-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Bestseller
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Custom Matte Lipstick</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(42 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Long-lasting matte lipstick with customizable shade and packaging. Perfect for branding.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$24.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="serum">
+                    <div class="h-64 bg-light relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFF5F8" />
+                            <g transform="translate(70, 20)">
+                                <rect x="0" y="30" width="60" height="130" rx="10" fill="#FFF5F8" stroke="#FF6B98" stroke-width="3" />
+                                <rect x="10" y="40" width="40" height="110" rx="5" fill="url(#grad1)" opacity="0.7" />
+                                <circle cx="30" cy="30" r="15" fill="#FFF5F8" stroke="#FF6B98" stroke-width="3" />
+                                <circle cx="30" cy="30" r="8" fill="#FF6B98" opacity="0.5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Hydrating Face Serum</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(38 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Deeply hydrating serum with hyaluronic acid. Custom formulation for different skin types.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$39.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="cream">
+                    <div class="h-64 bg-light relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFF5F8" />
+                            <g transform="translate(50, 40)">
+                                <circle cx="50" cy="70" r="50" fill="#FFF5F8" stroke="#FF6B98" stroke-width="3" />
+                                <ellipse cx="50" cy="50" rx="40" ry="15" fill="#FFC0D3" />
+                                <circle cx="50" cy="20" r="20" fill="#FFF5F8" stroke="#FF6B98" stroke-width="2" />
+                            </g>
+                        </svg>
+                        <div class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">
+                            New
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Nourishing Night Cream</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(27 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Rich night cream with custom formulation for different skin concerns. Personalized packaging.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$45.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="makeup">
+                    <div class="h-64 bg-secondary relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFC0D3" />
+                            <g transform="translate(40, 40)">
+                                <rect x="0" y="0" width="120" height="20" rx="5" fill="#2D1832" />
+                                <rect x="0" y="20" width="120" height="100" rx="5" fill="#FFF5F8" stroke="#2D1832" stroke-width="2" />
+                                <circle cx="30" cy="50" r="15" fill="#FF6B98" />
+                                <circle cx="70" cy="50" r="15" fill="#8A2BE2" />
+                                <circle cx="110" cy="50" r="15" fill="#2D1832" />
+                                <circle cx="30" cy="90" r="15" fill="#FFC0D3" />
+                                <circle cx="70" cy="90" r="15" fill="#FF6B98" opacity="0.5" />
+                                <circle cx="110" cy="90" r="15" fill="#8A2BE2" opacity="0.5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Custom Eyeshadow Palette</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(52 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Create your own eyeshadow palette with custom shades and personalized packaging.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$59.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="serum">
+                    <div class="h-64 bg-light relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFF5F8" />
+                            <g transform="translate(60, 20)">
+                                <rect x="10" y="30" width="60" height="140" rx="30" fill="#FFF5F8" stroke="#8A2BE2" stroke-width="3" />
+                                <rect x="20" y="40" width="40" height="120" rx="20" fill="url(#grad1)" opacity="0.5" />
+                                <circle cx="40" cy="30" r="15" fill="#FFF5F8" stroke="#8A2BE2" stroke-width="3" />
+                                <circle cx="40" cy="30" r="8" fill="#8A2BE2" opacity="0.5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Vitamin C Brightening Serum</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(31 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Brightening serum with vitamin C. Custom concentration based on skin sensitivity.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$42.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="lipstick">
+                    <div class="h-64 bg-secondary relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFC0D3" />
+                            <g transform="translate(70, 30)">
+                                <rect x="0" y="20" width="60" height="30" rx="5" fill="#FF6B98" />
+                                <rect x="15" y="50" width="30" height="100" rx="5" fill="#FF6B98" />
+                                <path d="M15,50 L45,50 L30,30 Z" fill="#2D1832" />
+                                <rect x="15" y="150" width="30" height="10" rx="2" fill="#2D1832" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Hydrating Lip Gloss</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(45 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Moisturizing lip gloss with custom tint and flavor. Perfect for branded giveaways.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$19.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 7 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="cream">
+                    <div class="h-64 bg-light relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFF5F8" />
+                            <g transform="translate(60, 30)">
+                                <rect x="0" y="20" width="80" height="40" rx="5" fill="#FFF5F8" stroke="#FF6B98" stroke-width="2" />
+                                <rect x="10" y="60" width="60" height="90" rx="5" fill="#FFF5F8" stroke="#FF6B98" stroke-width="2" />
+                                <rect x="20" y="70" width="40" height="70" rx="3" fill="#FFC0D3" opacity="0.7" />
+                                <circle cx="40" cy="20" r="15" fill="#FFF5F8" stroke="#FF6B98" stroke-width="2" />
+                            </g>
+                        </svg>
+                        <div class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Popular
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Hand & Body Lotion</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(36 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Nourishing lotion with custom fragrance and personalized packaging for events or branding.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$29.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 8 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-md" data-category="makeup">
+                    <div class="h-64 bg-secondary relative overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#FFC0D3" />
+                            <g transform="translate(50, 40)">
+                                <circle cx="50" cy="60" r="50" fill="#2D1832" />
+                                <circle cx="50" cy="60" r="45" fill="#FFF5F8" />
+                                <circle cx="30" cy="40" r="15" fill="#FF6B98" />
+                                <circle cx="70" cy="40" r="15" fill="#8A2BE2" />
+                                <circle cx="30" cy="80" r="15" fill="#FFC0D3" />
+                                <circle cx="70" cy="80" r="15" fill="#FF6B98" opacity="0.5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Custom Blush Compact</h3>
+                        <div class="flex items-center mb-3">
+                            <span class="text-yellow-500 mr-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </span>
+                            <span class="text-gray-600 text-sm">(29 reviews)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Silky blush in customizable shades with personalized compact design for branding.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$34.99</span>
+                            <button class="product-details-btn bg-primary hover:bg-opacity-90 text-white px-4 py-2 rounded-full text-sm transition-all">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="relative">
+                        <div class="absolute -top-6 -left-6 w-32 h-32 bg-secondary rounded-full opacity-50"></div>
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-accent rounded-full opacity-30"></div>
+                        <svg class="w-full max-w-md mx-auto" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="200" cy="200" r="180" fill="white" stroke="#FF6B98" stroke-width="2" />
+                            <g transform="translate(80, 80)">
+                                <!-- Lab Equipment -->
+                                <rect x="40" y="60" width="80" height="160" rx="5" fill="#FFF5F8" stroke="#FF6B98" stroke-width="2" />
+                                <rect x="50" y="70" width="60" height="140" rx="3" fill="#FFC0D3" opacity="0.5" />
+                                
+                                <!-- Beakers -->
+                                <rect x="150" y="120" width="40" height="60" rx="3" fill="#FFF5F8" stroke="#8A2BE2" stroke-width="2" />
+                                <rect x="155" y="125" width="30" height="50" rx="2" fill="#8A2BE2" opacity="0.3" />
+                                
+                                <rect x="200" y="100" width="40" height="80" rx="3" fill="#FFF5F8" stroke="#FF6B98" stroke-width="2" />
+                                <rect x="205" y="105" width="30" height="70" rx="2" fill="#FF6B98" opacity="0.3" />
+                                
+                                <!-- Cosmetic Ingredients -->
+                                <circle cx="170" cy="60" r="20" fill="#FFC0D3" />
+                                <circle cx="220" cy="50" r="15" fill="#8A2BE2" opacity="0.5" />
+                                <circle cx="250" cy="70" r="25" fill="#FF6B98" opacity="0.3" />
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold mb-6">About SK Cosmetic</h2>
+                    <p class="text-gray-700 mb-6">
+                        SK Cosmetic is a custom cosmetic brand specializing in personalized beauty products designed for every skin type. 
+                        We believe that beauty products should be as unique as you are.
+                    </p>
+                    <p class="text-gray-700 mb-6">
+                        Our team of expert formulators works closely with clients to create custom products that meet their specific needs, 
+                        whether it's for personal use, special events, or brand promotion.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-2 mr-4">
+                                <i class="fas fa-leaf text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Natural Ingredients</h3>
+                                <p class="text-sm text-gray-600">We use high-quality, natural ingredients in all our formulations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-2 mr-4">
+                                <i class="fas fa-flask text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Custom Formulations</h3>
+                                <p class="text-sm text-gray-600">Each product is tailored to your specific needs and preferences.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-2 mr-4">
+                                <i class="fas fa-heart text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Cruelty-Free</h3>
+                                <p class="text-sm text-gray-600">We never test our products on animals.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-2 mr-4">
+                                <i class="fas fa-recycle text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Eco-Friendly</h3>
+                                <p class="text-sm text-gray-600">Sustainable packaging options for environmentally conscious clients.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="bg-primary hover:bg-opacity-90 text-white font-medium py-3 px-8 rounded-full transition-all inline-block">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Hear from businesses and individuals who have experienced our custom cosmetic products
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-light rounded-xl p-8 shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-serif font-bold text-primary text-xl">S</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-600">Beauty Salon Owner</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700">
+                        "The custom lipstick line we created with SK Cosmetic has been a game-changer for our salon. 
+                        Our clients love having products with our branding, and the quality is exceptional."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-light rounded-xl p-8 shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-serif font-bold text-primary text-xl">M</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Michael Chen</h4>
+                            <p class="text-sm text-gray-600">Event Planner</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-700">
+                        "We ordered custom hand creams as wedding favors, and they were a huge hit! The packaging was beautiful, 
+                        and the personalized touch made the gifts extra special."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-light rounded-xl p-8 shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-serif font-bold text-primary text-xl">A</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Aisha Patel</h4>
+                            <p class="text-sm text-gray-600">Boutique Owner</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700">
+                        "The custom serums we created with SK Cosmetic have become our boutique's bestsellers. 
+                        The quality is outstanding, and our customers love the personalized formulations."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">Product Blog &amp; Insights</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Explore our latest articles, customer feedback, and product-related videos to stay updated and inspired!
+                </p>
+            </div>
+            <!-- Blog Articles -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="bg-light rounded-xl shadow-md p-6 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80" alt="Lipstick Blog" class="rounded-lg mb-4 h-48 object-cover">
+                    <h3 class="font-serif text-xl font-bold mb-2">How to Choose the Perfect Lipstick Shade</h3>
+                    <p class="text-gray-700 mb-4">Discover tips for selecting lipstick shades that complement your skin tone and style. Our experts share their favorite trends and custom options.</p>
+                    <a href="#" class="text-primary font-medium hover:underline mt-auto">Read More</a>
+                </div>
+                <div class="bg-light rounded-xl shadow-md p-6 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Serum Blog" class="rounded-lg mb-4 h-48 object-cover">
+                    <h3 class="font-serif text-xl font-bold mb-2">Benefits of Custom Face Serums</h3>
+                    <p class="text-gray-700 mb-4">Learn why personalized serums are more effective for your unique skin needs. We break down ingredients and customization options.</p>
+                    <a href="#" class="text-primary font-medium hover:underline mt-auto">Read More</a>
+                </div>
+                <div class="bg-light rounded-xl shadow-md p-6 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Cream Blog" class="rounded-lg mb-4 h-48 object-cover">
+                    <h3 class="font-serif text-xl font-bold mb-2">Night Creams: Why Customization Matters</h3>
+                    <p class="text-gray-700 mb-4">Find out how custom night creams can address your specific skin concerns and improve your nightly skincare routine.</p>
+                    <a href="#" class="text-primary font-medium hover:underline mt-auto">Read More</a>
+                </div>
+            </div>
+            <!-- Feedback Section -->
+            <div class="mb-16">
+                <h3 class="font-serif text-2xl font-bold mb-6 text-center">Customer Feedback</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-3">
+                            <div>
+                                <h4 class="font-bold">Fatima Noor</h4>
+                                <span class="text-yellow-500 text-sm">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"SK Cosmetic ka lipstick shade bohat zabardast hai! Long lasting or lips dry nahi hotay. Highly recommended!"</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-3">
+                            <div>
+                                <h4 class="font-bold">Ali Raza</h4>
+                                <span class="text-yellow-500 text-sm">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Face serum use kiya, skin bohat fresh or hydrated feel hoti hai. Customization ka option best hai!"</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-3">
+                            <div>
+                                <h4 class="font-bold">Sana Sheikh</h4>
+                                <span class="text-yellow-500 text-sm">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Night cream ki fragrance or texture bohat achi hai. Mere skin pe bohat positive effect aya!"</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-3">
+                            <div>
+                                <h4 class="font-bold">Usman Tariq</h4>
+                                <span class="text-yellow-500 text-sm">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Hand &amp; body lotion events k liye order kiya, guests ne bohat pasand kiya. Packaging bhi zabardast thi!"</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-3">
+                            <div>
+                                <h4 class="font-bold">Ayesha Khan</h4>
+                                <span class="text-yellow-500 text-sm">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"Blush compact ki shades bohat unique hain. Customization ki wajah se perfect match mil gaya!"</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-3">
+                            <div>
+                                <h4 class="font-bold">Bilal Ahmed</h4>
+                                <span class="text-yellow-500 text-sm">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">"SK Cosmetic ki service or quality dono lajawab hain. Bar bar order karunga!"</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Videos Section -->
+            <div>
+                <h3 class="font-serif text-2xl font-bold mb-6 text-center">Product Related Videos</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/LbFgTReQ550?si=UlqYQrdeDzHNLtSr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/tgaHgg6q2fI?si=Ofi4Fi7X9FqrfLSI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/1Q8fG0TtVAY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Interested in our custom cosmetic products? Contact us to discuss your needs or place an order.
+                </p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Contact Form -->
+                <div class="lg:w-2/3 bg-white rounded-xl shadow-md p-8">
+                    <h3 class="font-serif text-2xl font-bold mb-6">Send Us a Message</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                            <input type="text" id="subject" name="subject" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                            <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="bg-primary hover:bg-opacity-90 text-white font-medium py-3 px-8 rounded-full transition-all">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="lg:w-1/3">
+                    <div class="bg-white rounded-xl shadow-md p-8 mb-8">
+                        <h3 class="font-serif text-2xl font-bold mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-primary rounded-full p-2 mr-4">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Address</h4>
+                                    <p class="text-gray-600">123 Beauty Lane, Cosmetic City, CC 12345</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary rounded-full p-2 mr-4">
+                                    <i class="fas fa-phone text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Phone</h4>
+                                    <p class="text-gray-600">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary rounded-full p-2 mr-4">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <p class="text-gray-600">info@skcosmetic.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary rounded-full p-2 mr-4">
+                                    <i class="fas fa-clock text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Business Hours</h4>
+                                    <p class="text-gray-600">Monday - Friday: 9am - 5pm</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-md p-8">
+                        <h3 class="font-serif text-2xl font-bold mb-6">Connect With Us</h3>
+                        <div class="flex space-x-4">
+                            <a href="https://instagram.com/skcosmetic" target="_blank" class="bg-primary hover:bg-opacity-90 text-white rounded-full p-3 transition-all">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://facebook.com/skcosmetic" target="_blank" class="bg-primary hover:bg-opacity-90 text-white rounded-full p-3 transition-all">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://twitter.com/skcosmetic" target="_blank" class="bg-primary hover:bg-opacity-90 text-white rounded-full p-3 transition-all">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://pinterest.com/skcosmetic" target="_blank" class="bg-primary hover:bg-opacity-90 text-white rounded-full p-3 transition-all">
+                                <i class="fab fa-pinterest-p"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-serif text-xl font-bold mb-4">SK Cosmetic</h3>
+                    <p class="text-gray-300 mb-4">
+                        Custom beauty products designed for every skin type. Personalized cosmetics for individuals and businesses.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/skcosmetic" target="_blank" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/skcosmetic" target="_blank" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/skcosmetic" target="_blank" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://pinterest.com/skcosmetic" target="_blank" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-serif text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="#products" class="text-gray-300 hover:text-primary transition-colors">Products</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#blog" class="text-gray-300 hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-serif text-xl font-bold mb-4">Products</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#products" class="text-gray-300 hover:text-primary transition-colors">Lipsticks</a></li>
+                        <li><a href="#products" class="text-gray-300 hover:text-primary transition-colors">Serums</a></li>
+                        <li><a href="#products" class="text-gray-300 hover:text-primary transition-colors">Creams</a></li>
+                        <li><a href="#products" class="text-gray-300 hover:text-primary transition-colors">Makeup</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-serif text-xl font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2 text-primary"></i>
+                            <span class="text-gray-300">123 Beauty Lane, Cosmetic City, CC 12345</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone mt-1 mr-2 text-primary"></i>
+                            <span class="text-gray-300">+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-2 text-primary"></i>
+                            <span class="text-gray-300">info@skcosmetic.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400">
+                <p>
+                  &copy; 2025 Niraj Kr Singh. All rights reserved. </span>.
+                <br>
+                Visit: <a href="https://nirajkrsingh.vercel.app" target="_blank" rel="noopener" class="text-primary hover:underline">nirajkrsingh.vercel.app</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="absolute inset-0 flex items-center justify-center p-4">
+            <div class="bg-white rounded-xl shadow-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="relative">
+                    <button id="close-modal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                    <div id="modal-content" class="p-6">
+                        <!-- Content will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message Toast -->
+    <div id="success-toast" class="fixed bottom-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 z-50 hidden">
+        <div class="flex items-center">
+            <i class="fas fa-check-circle mr-2"></i>
+            <span>Message sent successfully! We'll get back to you soon.</span>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'968cadcba36159a5',t:'MTc1NDEyODMwOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
